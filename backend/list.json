@@ -1,0 +1,8 @@
+[{"img":"burger.png","name":"The Burger Collective","cuisine":"American • Burgers • Wings","rating":"4.5","time":"20-30 mins","category":"Fast Food","rest_id":"2"},
+{"img":"pizz.png","name":"Pizza Paradise","cuisine":"Italian • Wood Fired • Pasta","rating":"4.8","time":"25-35 mins","category":"Fast Food","rest_id":"3"},
+{"img":"biryani.png","name":"Behrouz Biryani","cuisine":"Mughlai • Biryani • Kebabs","rating":"4.6","time":"30-40 mins","category":"Indian","rest_id":"4"},
+{"img":"grill.png","name":"The Golden Grill","cuisine":"Continental • Steaks • Grills","rating":"3.3","time":"25-35 mins","category":"Fast Food","rest_id":"1"},
+{"img":"dragon.png","name":"Red Dragon Kitchen","cuisine":"Chinese • Noodles • Dim Sum","rating":"4.7","time":"20-30 mins","category":"Chinese","rest_id":"5"},
+{"img":"lotus.png","name":"Lotus Wok","cuisine":"Chinese • Asian • Stir Fry","rating":"4.5","time":"25-35 mins","category":"Chinese","rest_id":"6"},
+{"img":"greenbowl.png","name":"Green Bowl Cafe","cuisine":"Healthy • Salads • Smoothies","rating":"4.6","time":"20-30 mins","category":"Healthy","rest_id":"7"},
+{"img":"dessert.png","name":"Sugar & Whisk","cuisine":"Desserts • Cakes • Ice Cream","rating":"4.8","time":"15-25 mins","category":"Desserts","rest_id":"8"}]
